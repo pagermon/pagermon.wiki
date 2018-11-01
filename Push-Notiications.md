@@ -6,4 +6,5 @@ Pagermon currently has two types of push notifications:
 
 **2) TeleGram** - This uses [Telegram Api](https://www.telegram.org/) a free open source messaging program to send notifications/messages.
 
-We will go into details about thi
+We will go into details about this below
+
