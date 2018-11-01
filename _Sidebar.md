@@ -1,7 +1,7 @@
 [Home]]
 
-* [[Guides]]
-  * [[Getting started]]
+* [[Getting Started]]
+  * [[Prequistes]]
 * [[Push Notifications]]
   * [[Pushover]]
   * [[Telegram]]
