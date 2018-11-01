@@ -1,4 +1,5 @@
-1.[Home](https://github.com/<Username>/<Project Name>/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
+
+1.[Home](https://github.com/s3m1s0n1c/pagermon/wiki)
++ [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki/Getting Started)
++ [Two](https://github.com/s3m1s0n1c/pagermon/wiki/Two)
++ [Three](https://github.com/s3m1s0n1c/pagermon/wiki/Three)
