@@ -1,9 +1,9 @@
 ### Telegram Notifications
 
 To get Telegram Notifications working with Pagermon you need a few things
-* Telegram Account
+* Telegram Account/App
 * Telegram Bot API Key
-* Telegram Channel/Group or Chat ID
+* Telegram Channel/Group or User Chat ID
 
 **Telegram Account**
 1) Download Telegram on your mobile device from [Telegram Apps](https://telegram.org/apps) Page
@@ -23,7 +23,8 @@ It will look like this: 517933208:Z1AcweYqmPgatZ4BARcwKxDCdOHByP13GOq
 8) Enter this HTTP API into the Settings section in Pagermon.
 
 **Telegram Channel/Group/User Chat ID**
-This is the ChatID of the channel/group or User that goes into each Alias in Pagermon
+This is the Chat ID of the channel/group or User that goes into each Alias in Pagermon
+Select below which one you want to send Pagermon notifications to.
 
 **Channel/Group:**
 If you want to transmit Pagermon messages into a Telegram Channel/Group
