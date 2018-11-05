@@ -10,6 +10,7 @@ To get Telegram Notifications working with Pagermon you need a few things
 2) Open the App and enter your phone number and enter confirmation code
 
 **Telegram Bot API Key**
+
 This is the key that will allow communication between Pagermon and Telegram API and goes into Settings in Pagermon
 
 1) Click Contacts at the bottom of the screen 
