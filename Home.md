@@ -71,6 +71,7 @@ This is the Chat ID of the channel/group or User that goes into each Alias in Pa
 Select below which one you want to send Pagermon notifications to.
 
 **Channel/Group:**
+
 If you want to transmit Pagermon messages into a Telegram Channel/Group
 1) Create a channel/group in the Telegram App
 2) Add your bot to your channel/group as **ADMIN** otherwise it won't be able to talk in the channel/group
@@ -85,6 +86,7 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 8) Enter this Chat ID into Telegram section in the Alias in Pagermon
 
 **User**
+
 If you want to transmit Pagermon messages to a certain user.
 1) Lookup user bot username in search bar and start conversation with bot
 2) To get the Chat ID Right Click [Here](https://api.telegram.org/botINSERTAPIKEYHERE/getUpdates) and open in a new window
