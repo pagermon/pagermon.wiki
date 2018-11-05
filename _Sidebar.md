@@ -1,6 +1,6 @@
 Home
 
-* Getting Started
+* [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki#getting-started)
   * [[Prerequisites]]
 * [Notifications](https://github.com/s3m1s0n1c/pagermon/wiki#notifications)
   * [[Pushover]]
