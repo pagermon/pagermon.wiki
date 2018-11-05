@@ -1,4 +1,4 @@
-### ### Telegram Notifications
+# Telegram Notifications
 
 To get Telegram Notifications working with Pagermon you need a few things
 * Telegram Account/App
