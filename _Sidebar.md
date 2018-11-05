@@ -2,6 +2,6 @@ Home
 
 * [[Getting Started]]
   * [[Prerequisites]]
-* [[Push Notifications]]
+* [[Notifications]]
   * [[Pushover]]
   * [[Telegram]]
