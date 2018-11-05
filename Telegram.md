@@ -33,7 +33,7 @@ If you want to transmit Pagermon messages into a Telegram Channel/Group
 2) Add your bot to your channel/group as **ADMIN** otherwise it won't be able to talk in the channel/group
 3) To get the Chat ID Right Click [Here](https://api.telegram.org/botINSERTAPIKEYHERE/getUpdates) and open in a new window
 4) Edit address and after `https://api.telegram.org/bot` insert the API Key for your bot so it looks like this
-`517933208:Z1AcweYqmPgatZ4BARcwKxDCdOHByP13GOq` and hit enter..
+`https://api.telegram.org/bot517933208:Z1AcweYqmPgatZ4BARcwKxDCdOHByP13GOq/getUpdates` and hit enter..
 5) Go to the channel/group on your device and type some text and hit enter
 6) Refresh the getupdates page `https://api.telegram.org/bot517933208:Z1AcweYqmPgatZ4BARcwKxDCdOHByP13GOq/getUpdates` and your should see JSON data on there.
 Example: `{"ok":true,"result":[{"update_id":39566311,
