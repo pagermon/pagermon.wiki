@@ -39,7 +39,7 @@ If you want to transmit Pagermon messages into a Telegram Channel/Group
 Example: `{"ok":true,"result":[{"update_id":39566311,
 "channel_post":{"message_id":3,"chat":{"id":-2083877824678,"title":"Your Channel/Group Name","type":"channel or group"},"date":1541396850,"text":"Hi To Channel/Group"}}]}`
 7) get the data after "id": which will be usually start with a minus sign - eg. `-2083877824678`
-8) Enter this chat ID into any alias you want to go to this channel/group
+8) Enter this Chat ID into Telegram section in the Alias in Pagermon
 
 ### **User**
 If you want to transmit Pagermon messages to a certain user.
@@ -52,7 +52,6 @@ If you want to transmit Pagermon messages to a certain user.
 Example: `{"ok":true,"result":[{"update_id":39566311,
 "message":{"message_id":3,"from":{"id":483981256,"is_bot":false,"first_name":"FIRSTNAME","last_name":"LASTNAME","username":"USERNAME","language_code":"en-GB"},"chat":{"id":847257031,"first_name":"FIRSTNAME","last_name":"LASTNAME","username":"USERNAME","type":"private"},"date":1541396850,"text":"Hello Bot"}}]}`
 7) get the data after "id": which will look like `483981256`
-8) Enter this chat ID into any alias you want to go to this channel/group
-
+8) Enter this Chat ID into Telegram section in the Alias in Pagermon
 
 
