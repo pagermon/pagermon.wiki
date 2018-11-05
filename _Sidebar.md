@@ -2,7 +2,7 @@ Home
 
 * Getting Started
   * [[Prerequisites]]
-* [[Notifications]]
+* [Notifications](https://github.com/s3m1s0n1c/pagermon/wiki#notifications)
   * [[Pushover]]
   * [Telegram](https://github.com/s3m1s0n1c/pagermon/wiki#telegram-notifications)
     * [Create Account](https://github.com/s3m1s0n1c/pagermon/wiki#telegram-account)
