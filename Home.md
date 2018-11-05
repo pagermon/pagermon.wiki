@@ -49,7 +49,7 @@ To get Telegram Notifications working with Pagermon you need a few things
 * Telegram Channel/Group or User Chat ID
 
 ### **Telegram Account**
-1) Download Telegram on your mobile device from <a href="https://telegram.org/apps" target="_blank">Telegram Apps </a> Page
+1) Download Telegram on your mobile device from [Telegram App](https://telegram.org/apps) Page
 2) Open the App and enter your phone number and enter confirmation code
 
 ### **Telegram Bot API Key**
