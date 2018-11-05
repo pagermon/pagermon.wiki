@@ -85,7 +85,7 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 7) get the data after "id": which will be usually start with a minus sign - eg. `-2083877824678`
 8) Enter this Chat ID into Telegram section in the Alias in Pagermon
 
-**User**
+**User:**
 
 If you want to transmit Pagermon messages to a certain user.
 1) Lookup user bot username in search bar and start conversation with bot
