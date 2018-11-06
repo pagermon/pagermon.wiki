@@ -1,7 +1,5 @@
 # Home
 
-This is the Wiki for the [Pagermon](https://github.com/davidmckenzie/pagermon) Project developed by [David](https://github.com/davidmckenzie)
-
 PagerMon is an API driven client/server framework for parsing and displaying pager messages from multimon-ng.
 
 It is built around POCSAG messages, but should easily support other message types as required.
