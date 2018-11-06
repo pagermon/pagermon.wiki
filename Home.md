@@ -70,7 +70,7 @@ This will run the program and output logs to screen(console) -  (mostly for deve
 This will also restart Pagermon instance if it crashes - (mostly for production)
 
 
-##Stand Alone
+## Stand Alone
 
 Type the following into the Terminal:
 ```
