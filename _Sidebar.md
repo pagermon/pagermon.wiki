@@ -1,4 +1,4 @@
-* [Home](https://github.com/s3m1s0n1c/pagermon/wiki#home)
+* [Home](https://github.com/s3m1s0n1c/pagermon/wiki)
 * [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki#getting-started)
 * [Server Installation](https://github.com/s3m1s0n1c/pagermon/wiki#installation)
   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
