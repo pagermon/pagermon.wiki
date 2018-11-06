@@ -1,11 +1,11 @@
 Home
 
 * [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki#getting-started)
+* [Server Installation](https://github.com/s3m1s0n1c/pagermon/wiki#installation)
   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
   * [Recommended](https://github.com/s3m1s0n1c/pagermon/wiki#recommended)
-* [Server Installation](https://github.com/s3m1s0n1c/pagermon/wiki#installation)
   * [Installing Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki/Home/_edit#installing-prerequisites)
-  * [Installing Pagermon](https://github.com/s3m1s0n1c/pagermon/wiki#installing-pagermon)
+  * [Installing Server](https://github.com/s3m1s0n1c/pagermon/wiki#installing-pagermon)
 * [Running Pagermon](https://github.com/s3m1s0n1c/pagermon/wiki#running-pagermon)
   * [Stand Alone](https://github.com/s3m1s0n1c/pagermon/wiki#stand-alone)
   * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki#pm2)
