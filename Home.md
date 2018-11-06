@@ -60,7 +60,7 @@ npm install
 export NODE_ENV=production
 ```
 
-## Running Pagermon 
+# Running Pagermon 
 
 So Pagermon can run 2 ways:
 
@@ -97,7 +97,7 @@ pm2 start process.json
     $ sudo pm2 logrotate -u user
 ```
 
-##Accessing Pagermon
+# Accessing Pagermon
 
 1) Now login via the website, default port is 3000, default credentials are 'admin' / 'changeme'
 2) Head to /admin, change your password, and generate some API keys
