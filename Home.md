@@ -48,12 +48,12 @@ These programs/libraries are required for Pagermon to work
 `npm install`
 
 7) Set node enviroment to production
-`$ export NODE_ENV=production`
+`export NODE_ENV=production`
 
 
 ## Running Pagermon 
 
-So Pagermon can run 2 ways
+So Pagermon can run 2 ways:
 
 * Stand Alone - Run manually using node
 This will run the program and output logs to screen(console) -  (mostly for development)
@@ -63,24 +63,31 @@ This will also restart Pagermon instance if it crashes - (mostly for production)
 
 ##Stand Alone
 
+Type the following into the Terminal:
+`node app.js`
+Pagermon will now run and output access and error logs to console screen
 
+## PM2
 
-    $ pm2 start server/process.json
+1) Type the following into the Terminal:
+`pm2 start process.json`
 
-1) Copy server/process-default.json to server/process.json and modify according to your environment
-3) To start on boot, let pm2 handle it:
+2) To start on boot, let pm2 handle it:
 ```
     $ sudo pm2 startup
     $ pm2 save
 ```
-4) You probably want to rotate logs, too:
+3) You probably want to rotate logs, too:
 ```
     $ pm2 install pm2-logrotate
     $ sudo pm2 logrotate -u user
 ```
-5) Now login via the website, default port is 3000, default credentials are 'admin' / 'changeme'
-6) Head to /admin, change your password, and generate some API keys
-6) Grab your API keys and drop them in the PagerMon client, then you're good to go!
+
+##Accessing Pagermon
+
+1) Now login via the website, default port is 3000, default credentials are 'admin' / 'changeme'
+2) Head to /admin, change your password, and generate some API keys
+3) Grab your API keys and drop them in the PagerMon client, then you're good to go!
 
 # Notifications
 
