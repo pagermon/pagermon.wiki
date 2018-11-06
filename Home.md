@@ -8,7 +8,10 @@ These programs/libraries are required for Pagermon to work
 
 * [nodejs](https://nodejs.org/)
 * [npm](https://www.npmjs.com/)
-* sqlite3
+* [PM2](http://pm2.keymetrics.io/)
+* [sqlite3](www.sqlite.org)
+
+
 * Probably some other stuff
 
 #### Recommended
@@ -21,7 +24,7 @@ These programs/libraries are required for Pagermon to work
 1) Copy server/process-default.json to server/process.json and modify according to your environment
 2) Launch the app from the Terminal:
 ```
-    $ sudo apt-get install npm sqlite3
+    $ sudo apt-get install npm sqlite3 nodejs
     $ npm install npm@latest -g
     $ npm install pm2 -g
     $ npm install 
