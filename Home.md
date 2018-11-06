@@ -10,8 +10,6 @@ These programs/libraries are required for Pagermon to work
 * [npm](https://www.npmjs.com/)
 * [PM2](http://pm2.keymetrics.io/)
 * [sqlite3](www.sqlite.org)
-
-
 * Probably some other stuff
 
 #### Recommended
