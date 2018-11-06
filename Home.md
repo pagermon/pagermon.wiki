@@ -2,9 +2,15 @@
 
 These instructions will help you get Pagermon up and running on your local machine for development and testing purposes.
 
+Pagermon comes in two parts
+* Server - Serves Web Content and receives pager info from client. 
+* Client - Decodes Pager Information and sends it to client.
+
+# Server Installation
+
 ## Prerequisites
 
-These programs/libraries are required for Pagermon to work
+These programs/libraries are required for Pagermon Server to work
 
 * [nodejs](https://nodejs.org/) - JavaScript Programming Language
 * [npm](https://www.npmjs.com/) - Javascript Package Manager
@@ -18,8 +24,6 @@ These programs/libraries are required for Pagermon to work
 * [nvm](https://github.com/creationix/nvm#installation) - Node Version Manager
 * [nginx](https://www.nginx.com/)/[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
 
-# Server Installation
-
 ## Installing Prerequisites
 
 1) Run the following commands from Terminal:
@@ -29,7 +33,7 @@ These programs/libraries are required for Pagermon to work
     npm install pm2@latest -g
 ```
 
-## Installing Pagermon
+## Installing Pagermon Server
 
 1) Clone the Pagermon repo from https://github.com/davidmckenzie/pagermon
 ```
@@ -104,6 +108,8 @@ pm2 start process.json
 3) Grab your API keys and drop them in the PagerMon client, then you're good to go!
 
 # Client Installation
+
+## Installing Pagermon Client
 
 
 # Notifications
