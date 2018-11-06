@@ -6,17 +6,17 @@ These instructions will help you get Pagermon up and running on your local machi
 
 These programs/libraries are required for Pagermon to work
 
-* [nodejs](https://nodejs.org/)
-* [npm](https://www.npmjs.com/)
-* [PM2](http://pm2.keymetrics.io/)
-* [sqlite3](www.sqlite.org)
-* [Git Client](https://git-scm.com/)
-* Your fave editor eg nano or vi
+* [nodejs](https://nodejs.org/) - JavaScript Programming Language
+* [npm](https://www.npmjs.com/) - Javascript Package Manager
+* [PM2](http://pm2.keymetrics.io/) - Advanced Node.js Process Manager
+* [sqlite3](www.sqlite.org) - Flat File Database Engine
+* [Git Client](https://git-scm.com/) - Github.com client for getting source code
+* Terminal Editor eg. Nano or Vi
 
 ### Recommended
 
-* [nvm](https://github.com/creationix/nvm#installation)
-* [nginx](https://www.nginx.com/),[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
+* [nvm](https://github.com/creationix/nvm#installation) - Node Version Manager
+* [nginx](https://www.nginx.com/)/[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
 
 ## Installing Prerequisites
 
@@ -27,19 +27,36 @@ These programs/libraries are required for Pagermon to work
     $ npm install pm2@latest -g
 ```
 
+## Installing Pagermon
+
+1) Clone the Pagermon repo from https://github.com/davidmckenzie/pagermon
+
+``git clone https://github.com/davidmckenzie/pagermon.git``
+
+2) Move into the Pagermon Directory
+
+`cd pagermon/server`
+
+3) Copy process-default.json to process.json
+
+`cp process-default.json process.json`
+
+4) Use your fave editor to edit process.json to suit your enviroment
+
+`vi process.json` or `nano process.json`
+
+5) use npm install to install require node libraries
+
+`npm install`
 
 
 
-## Running the server
-
-
-
-
-1) Run the following commands from Terminal:
-
-
-    $ npm install 
+  
     $ export NODE_ENV=production
+`````
+
+
+
     $ pm2 start server/process.json
 
 1) Copy server/process-default.json to server/process.json and modify according to your environment
