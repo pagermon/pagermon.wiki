@@ -1,7 +1,7 @@
 Home
 
 * [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki#getting-started)
-   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
+  * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
 * [Installation](https://github.com/s3m1s0n1c/pagermon/wiki#installation)
     * [Installing Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki/Home/_edit#installing-prerequisites)
     * [Installing Pagermon
