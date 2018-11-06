@@ -21,7 +21,8 @@ These programs/libraries are required for Pagermon to work
 ## Installing Prerequisites
 
 1) Run the following commands from Terminal:
-``` sudo apt-get install npm sqlite3 nodejs git nano vi
+``` 
+    sudo apt-get install npm sqlite3 nodejs git nano vi
     npm install npm@latest -g
     npm install pm2@latest -g
 ```
@@ -29,32 +30,33 @@ These programs/libraries are required for Pagermon to work
 ## Installing Pagermon
 
 1) Clone the Pagermon repo from https://github.com/davidmckenzie/pagermon
-```git clone https://github.com/davidmckenzie/pagermon.git```
-
+```
+git clone https://github.com/davidmckenzie/pagermon.git
+```
 2) Move into the Pagermon directory
-
-`cd pagermon/`
-
+```
+cd pagermon/
+```
 3) Copy process-default.json to process.json
-
-`cp server/process-default.json server/process.json`
-
+```
+cp server/process-default.json server/process.json
+````
 4) Use your fave editor to edit process.json to suit your environment
-
-`vi process.json` or `nano process.json`
-
+```
+vi process.json` or `nano process.json
+```
 5) Move into Pagermon Server directory
-
-`cd server`
-
+```
+cd server
+```
 6) Install required node libraries
-
-`npm install`
-
+```
+npm install
+```
 7) Set node enviroment to production
-
-`export NODE_ENV=production`
-
+```
+export NODE_ENV=production
+```
 
 ## Running Pagermon 
 
@@ -69,20 +71,21 @@ This will also restart Pagermon instance if it crashes - (mostly for production)
 ##Stand Alone
 
 Type the following into the Terminal:
-
-`node app.js`
+```
+node app.js
+```
 
 Pagermon will now run and output access and error logs to console screen
 
 ## PM2
 
 1) Type the following into the Terminal:
-
-`pm2 start process.json`
+```
+pm2 start process.json
+```
 
 2) To start on boot, let pm2 handle it:
-```
-    sudo pm2 startup
+```sudo pm2 startup
     pm2 save
 ```
 3) You probably want to rotate logs, too:
