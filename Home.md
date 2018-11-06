@@ -18,7 +18,7 @@ These programs/libraries are required for Pagermon to work
 * [nvm](https://github.com/creationix/nvm#installation) - Node Version Manager
 * [nginx](https://www.nginx.com/)/[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
 
-# Installation
+# Server Installation
 
 ## Installing Prerequisites
 
@@ -102,6 +102,9 @@ pm2 start process.json
 1) Now login via the website, default port is 3000, default credentials are 'admin' / 'changeme'
 2) Head to /admin, change your password, and generate some API keys
 3) Grab your API keys and drop them in the PagerMon client, then you're good to go!
+
+# Client Installation
+
 
 # Notifications
 
