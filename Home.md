@@ -4,7 +4,10 @@ These instructions will help you get Pagermon up and running on your local machi
 
 ### Prerequisites
 
+These programs/libraries are required for Pagermon to work
+
 * [nodejs](https://nodejs.org/)
+* [npm](https://www.npmjs.com/)
 * sqlite3
 * Probably some other stuff
 
