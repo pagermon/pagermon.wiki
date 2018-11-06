@@ -18,6 +18,8 @@ These programs/libraries are required for Pagermon to work
 * [nvm](https://github.com/creationix/nvm#installation) - Node Version Manager
 * [nginx](https://www.nginx.com/)/[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
 
+# Installation
+
 ## Installing Prerequisites
 
 1) Run the following commands from Terminal:
@@ -85,7 +87,8 @@ pm2 start process.json
 ```
 
 2) To start on boot, let pm2 handle it:
-```sudo pm2 startup
+```
+    sudo pm2 startup
     pm2 save
 ```
 3) You probably want to rotate logs, too:
