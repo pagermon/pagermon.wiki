@@ -30,30 +30,38 @@ These programs/libraries are required for Pagermon to work
 ## Installing Pagermon
 
 1) Clone the Pagermon repo from https://github.com/davidmckenzie/pagermon
+`git clone https://github.com/davidmckenzie/pagermon.git`
 
-``git clone https://github.com/davidmckenzie/pagermon.git``
-
-2) Move into the Pagermon Directory
-
-`cd pagermon/server`
+2) Move into the Pagermon directory
+`cd pagermon/`
 
 3) Copy process-default.json to process.json
-
-`cp process-default.json process.json`
+`cp server/process-default.json server/process.json`
 
 4) Use your fave editor to edit process.json to suit your enviroment
-
 `vi process.json` or `nano process.json`
 
-5) use npm install to install require node libraries
+5) Move into Pagermon Server directory
+`cd server`
 
+6) Install required node libraries
 `npm install`
 
+7) Set node enviroment to production
+`$ export NODE_ENV=production`
 
 
-  
-    $ export NODE_ENV=production
-`````
+## Running Pagermon 
+
+So Pagermon can run 2 ways
+
+* Stand Alone - Run manually using node
+This will run the program and output logs to screen(console) -  (mostly for development)
+* PM2 - Run Automatically sing Pm2. 
+This will also restart Pagermon instance if it crashes - (mostly for production)
+
+
+##Stand Alone
 
 
 
