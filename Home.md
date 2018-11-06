@@ -22,7 +22,7 @@ The UI is built around a Node/Express/Angular/Bootstrap stack, while the client 
     * [Pushover](https://pushover.net/) Integration - near realtime muti-device notification service
     * [Telegram](https://telegram.org/) Integration - near realtime cloud based multi-device messaging
     * Email Support for conventional SMTP email notifications 
-* May or may not contain cute puppies
+* May or may not contain cute puppies & unicorns
 
 ### Planned Features
 
@@ -42,7 +42,6 @@ The UI is built around a Node/Express/Angular/Bootstrap stack, while the client 
 ![desktop view](http://i.imgur.com/Zik74Dl.jpeg)
 
 ![alias edit](http://i.imgur.com/gus8QTe.jpeg)
-
 
 # Getting Started
 
