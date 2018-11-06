@@ -2,7 +2,7 @@
 
 These instructions will help you get Pagermon up and running on your local machine for development and testing purposes.
 
-### Prerequisites
+## Prerequisites
 
 These programs/libraries are required for Pagermon to work
 
@@ -10,10 +10,10 @@ These programs/libraries are required for Pagermon to work
 * [npm](https://www.npmjs.com/)
 * [PM2](http://pm2.keymetrics.io/)
 * [sqlite3](www.sqlite.org)
-* [Git Client](https://github.com/)
+* [Git Client](https://git-scm.com/)
 * Your fave editor eg nano or vi
 
-#### Recommended
+### Recommended
 
 * [nvm](https://github.com/creationix/nvm#installation)
 * [nginx](https://www.nginx.com/),[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
