@@ -1,4 +1,4 @@
-Home
+# Home
 
 * [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki#getting-started)
   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
