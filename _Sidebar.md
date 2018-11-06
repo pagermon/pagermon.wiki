@@ -10,7 +10,7 @@ Home
   * [Stand Alone](https://github.com/s3m1s0n1c/pagermon/wiki#stand-alone)
   * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki#pm2)
 * [Client Installtion](https://github.com/s3m1s0n1c/pagermon/wiki#client-installation)
-  *[Installing Client](https://github.com/s3m1s0n1c/pagermon/wiki#installing-pagermon-client)
+  * [Installing Client](https://github.com/s3m1s0n1c/pagermon/wiki#installing-pagermon-client)
 * [Notifications](https://github.com/s3m1s0n1c/pagermon/wiki#notifications)
   * [[Pushover]]
   * [Telegram](https://github.com/s3m1s0n1c/pagermon/wiki#telegram-notifications)
