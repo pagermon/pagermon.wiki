@@ -1,4 +1,4 @@
-## Getting Started
+# Getting Started
 
 These instructions will help you get Pagermon up and running on your local machine for development and testing purposes.
 
@@ -10,25 +10,39 @@ These programs/libraries are required for Pagermon to work
 * [npm](https://www.npmjs.com/)
 * [PM2](http://pm2.keymetrics.io/)
 * [sqlite3](www.sqlite.org)
-* Probably some other stuff
+* [Git Client](https://github.com/)
+* Your fave editor eg nano or vi
 
 #### Recommended
 
 * [nvm](https://github.com/creationix/nvm#installation)
-* nginx or some kind of reverse proxy for SSL offloading
+* [nginx](https://www.nginx.com/),[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
+
+## Installing Prerequisites
+
+1) Run the following commands from Terminal:
+```
+    $ sudo apt-get install npm sqlite3 nodejs git nano vi
+    $ npm install npm@latest -g
+    $ npm install pm2@latest -g
+```
+
+
+
 
 ## Running the server
 
-1) Copy server/process-default.json to server/process.json and modify according to your environment
-2) Launch the app from the Terminal:
-```
-    $ sudo apt-get install npm sqlite3 nodejs
-    $ npm install npm@latest -g
-    $ npm install pm2 -g
+
+
+
+1) Run the following commands from Terminal:
+
+
     $ npm install 
     $ export NODE_ENV=production
     $ pm2 start server/process.json
-```
+
+1) Copy server/process-default.json to server/process.json and modify according to your environment
 3) To start on boot, let pm2 handle it:
 ```
     $ sudo pm2 startup
