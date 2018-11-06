@@ -1,14 +1,14 @@
 Home
 
 * [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki#getting-started)
- * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
+   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
 * [Installation](https://github.com/s3m1s0n1c/pagermon/wiki#installation)
- * [Installing Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki/Home/_edit#installing-prerequisites)
- * [Installing Pagermon
+    * [Installing Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki/Home/_edit#installing-prerequisites)
+    * [Installing Pagermon
 * [Running Pagermon](https://github.com/s3m1s0n1c/pagermon/wiki#running-pagermon)
- * [Stand Alone](https://github.com/s3m1s0n1c/pagermon/wiki#stand-alone)
- * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki#pm2)
-* 
+    * [Stand Alone](https://github.com/s3m1s0n1c/pagermon/wiki#stand-alone)
+    * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki#pm2)
+
 * [Notifications](https://github.com/s3m1s0n1c/pagermon/wiki#notifications)
   * [[Pushover]]
   * [Telegram](https://github.com/s3m1s0n1c/pagermon/wiki#telegram-notifications)
