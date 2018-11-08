@@ -10,6 +10,7 @@
 * [[Running Pagermon]]
   * [Stand Alone]
   * [Using PM2]
+* [[Accessing Pagermon]]
 * [[Client Installtion]]
   * [Installing Client]
 * [Notifications]
