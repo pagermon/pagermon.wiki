@@ -1,4 +1,3 @@
-# Running Pagermon 
 
 So Pagermon can run 2 ways:
 
