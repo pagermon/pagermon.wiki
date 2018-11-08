@@ -7,12 +7,12 @@
   * [Recommended](https://github.com/s3m1s0n1c/pagermon/wiki/Server-Installation#recommended)
   * [Installing Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki/Server-Installation#installing-prerequisites)
   * [Installing Pagermon Server](https://github.com/s3m1s0n1c/pagermon/wiki/Server-Installation#installing-pagermon-server)
+* [[Client Installation]]
+  * [Installing Client]
 * [[Running Pagermon]]
   * [Stand Alone](https://github.com/s3m1s0n1c/pagermon/wiki/Running-Pagermon#stand-alone)
   * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki/Running-Pagermon#pm2)
 * [[Accessing Pagermon]]
-* [[Client Installation]]
-  * [Installing Client]
 * [[Notifications]]
   * [[Pushover]](pushme)
   * [[Telegram]](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-notifications)
