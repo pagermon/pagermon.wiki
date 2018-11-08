@@ -1,4 +1,4 @@
-## Pushover
+## Pushover Notifications
 
 
 ## Telegram Notifications
