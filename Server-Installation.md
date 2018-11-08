@@ -1,5 +1,3 @@
-# Server Installation
-
 ## Prerequisites
 
 These programs/libraries are required for Pagermon Server to work
