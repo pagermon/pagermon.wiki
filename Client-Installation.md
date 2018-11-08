@@ -2,8 +2,8 @@
 
 These programs/libraries are required for Pagermon Client to work
 
-* [RTL-SDR](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/) - RTL-SDR Library
-* [RTL-SDR dongle] - You can get these from ebay or other stores (Has to have RTL2832U chip)
+* [RTL-SDR](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/) - RTL-SDR tools/libraries to access RTL-SDR dongle
+* [RTL-SDR dongle] - You can get these from Ebay or other stores (Has to have RTL2832U chip)
 * [nodejs](https://nodejs.org/) - JavaScript Programming Language **(Only if installing separate from server)** 
 * [npm](https://www.npmjs.com/) - Javascript Package Manager **(Only if installing separate from server)**
 * [Git Client](https://git-scm.com/) - Github.com client for getting source code **(Only if installing separate from server)**
@@ -27,5 +27,6 @@ node reader.js
 
 ```-f 148.5875M``` - change this to the frequency you are decoding
 
+## Configuring Pagermon Client
 
 
