@@ -2,7 +2,7 @@
   * [Features](https://github.com/s3m1s0n1c/pagermon/wiki#features)
   * [Screenshots](https://github.com/s3m1s0n1c/pagermon/wiki#screenshots)
 * [[Getting Started]]
-* [[Server Installation]]](https://github.com/s3m1s0n1c/pagermon/wiki#installation)
+* [[Server Installation]]
   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
   * [Recommended](https://github.com/s3m1s0n1c/pagermon/wiki#recommended)
   * [Installing Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki/Home/_edit#installing-prerequisites)
