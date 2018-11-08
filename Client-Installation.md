@@ -29,4 +29,23 @@ node reader.js
 
 ## Configuring Pagermon Client
 
+Before running Pagermon Client you have to configure it to send the decoded info to the pagermon server.
+
+1) move into the client/config directory
+2) copy default.json to config.json using `cp default.json config.json`
+2) edit `config.json` with your favorite editor
+```
+{
+  "apikey": "changeme",
+  "hostname": "http://127.0.0.1:3000",
+  "identifier": "TEST"
+}
+```
+**apikey** = This is the API key generate on the Pagermon Server http://serverip/admin/settings
+
+**hostname** = The host name or IP of the Pagermon server (If you run Pagermon Server and Client on same PC then you can put this as `http://127.0.0.1:3000`
+
+**identifier** = This  will show up in the source column on the server web page good for when you have multiple sources and want to know which one the pager message is coming from
+
+
 
