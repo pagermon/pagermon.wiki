@@ -1,16 +1,17 @@
-## Prerequisites  installation
+## Prerequisites
 
 These programs/libraries are required for Pagermon Client to work
 
-* [nodejs](https://nodejs.org/) - JavaScript Programming Language
-* [npm](https://www.npmjs.com/) - Javascript Package Manager
-* [PM2](http://pm2.keymetrics.io/) - Advanced Node.js Process Manager
-* [sqlite3](www.sqlite.org) - Flat File Database Engine
-* [Git Client](https://git-scm.com/) - Github.com client for getting source code
-* Terminal Editor eg. Nano or Vi
-
-## Installing Prerequisites
-
-
+* [RTL-SDR](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/) - RTL-SDR Library
+* [RTL-SDR dongle] - You can get these from ebay or other stores (Has to have RTL2832U chip)
+* [nodejs](https://nodejs.org/) - JavaScript Programming Language **(Only if installing separate from server)** 
+* [npm](https://www.npmjs.com/) - Javascript Package Manager **(Only if installing separate from server)**
+* [Git Client](https://git-scm.com/) - Github.com client for getting source code **(Only if installing separate from server)**
 
 ## Installing Pagermon Client
+
+1) Run the following commands from Terminal:
+``` 
+cd pagermon/client
+npm install
+```
