@@ -15,3 +15,11 @@ These programs/libraries are required for Pagermon Client to work
 cd pagermon/client
 npm install
 ```
+2) edit reader.sh and edit frequency and rtl_device number
+
+```-d 0```- change this to your rtl_device number using rtl_test
+
+```-f 148.5875M``` - change this to the frequency you are decoding
+
+
+
