@@ -12,7 +12,7 @@
   * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki/Running-Pagermon#pm2)
 * [[Accessing Pagermon]]
 * [[Notifications]]
-  * [[Pushover]](pushme)
+  * [[Pushover]](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#pushover-notifications)
   * [[Telegram]](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-notifications)
     * [Create Account](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-account)
     * [API Key](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-bot-api-key)
