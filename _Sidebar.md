@@ -16,6 +16,6 @@
 * [[Notifications]]
   * [[Pushover]](pushme)
   * [[Telegram]](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-notifications)
-    * [Create Account]
-    * [API Key]
-    * [Chat ID]
+    * [Create Account](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-account)
+    * [API Key](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-bot-api-key)
+    * [Chat ID](https://github.com/s3m1s0n1c/pagermon/wiki/Notifications#telegram-channelgroupuser-chat-id)
