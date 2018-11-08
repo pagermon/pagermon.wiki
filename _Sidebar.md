@@ -11,7 +11,7 @@
   * [Stand Alone](https://github.com/s3m1s0n1c/pagermon/wiki/Running-Pagermon#stand-alone)
   * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki/Running-Pagermon#pm2)
 * [[Accessing Pagermon]]
-* [[Client Installtion]]
+* [[Client Installation]]
   * [Installing Client]
 * [[Notifications]]
   * [[Pushover]]
