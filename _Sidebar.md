@@ -13,7 +13,7 @@
 * [[Accessing Pagermon]]
 * [[Client Installtion]]
   * [Installing Client]
-* [Notifications]
+* [[Notifications]]
   * [[Pushover]]
   * [[Telegram]]
     * [Create Account]
