@@ -6,7 +6,7 @@
   * [Installing Pagermon Server](https://github.com/s3m1s0n1c/pagermon/wiki/Server-Installation#installing-pagermon-server)
 * [[Client Installation]]
   * [Installing Client]
-* [[Running Pagermon]]
+* [[Running Pagermon Server]]
   * [Stand Alone](https://github.com/s3m1s0n1c/pagermon/wiki/Running-Pagermon#stand-alone)
   * [Using PM2](https://github.com/s3m1s0n1c/pagermon/wiki/Running-Pagermon#pm2)
 * [[Accessing Pagermon]]
