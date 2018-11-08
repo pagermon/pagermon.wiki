@@ -1,5 +1,4 @@
 * [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki)
-
 * [[Server Installation]]
   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki/Server-Installation#prerequisites)
   * [Recommended](https://github.com/s3m1s0n1c/pagermon/wiki/Server-Installation#recommended)
