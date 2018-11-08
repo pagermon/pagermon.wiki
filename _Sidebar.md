@@ -1,7 +1,7 @@
 * [Home](https://github.com/s3m1s0n1c/pagermon/wiki)
   * [Features](https://github.com/s3m1s0n1c/pagermon/wiki#features)
   * [Screenshots](https://github.com/s3m1s0n1c/pagermon/wiki#screenshots)
-* [Getting Started](https://github.com/s3m1s0n1c/pagermon/wiki#getting-started)
+* [[Getting Started]]
 * [Server Installation](https://github.com/s3m1s0n1c/pagermon/wiki#installation)
   * [Prerequisites](https://github.com/s3m1s0n1c/pagermon/wiki#prerequisites)
   * [Recommended](https://github.com/s3m1s0n1c/pagermon/wiki#recommended)
