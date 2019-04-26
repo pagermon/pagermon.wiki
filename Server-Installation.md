@@ -3,16 +3,16 @@
 These programs/libraries are required for Pagermon Server to work
 
 * [nodejs](https://nodejs.org/) - JavaScript Programming Language
-* [npm](https://www.npmjs.com/) - Javascript Package Manager
+* [npm](https://www.npmjs.com/) - JavaScript Package Manager
 * [PM2](http://pm2.keymetrics.io/) - Advanced Node.js Process Manager
 * [sqlite3](www.sqlite.org) - Flat File Database Engine
 * [Git Client](https://git-scm.com/) - Github.com client for getting source code
-* Terminal Editor eg. Nano or Vi
+* Terminal Editor eg. Nano or Vi/Vim
 
 ### Recommended
 
 * [nvm](https://github.com/creationix/nvm#installation) - Node Version Manager
-* [nginx](https://www.nginx.com/)/[Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
+* [nginx](https://www.nginx.com/) or [Apache](https://httpd.apache.org/) or some kind of reverse proxy for SSL offloading
 
 ## Installing Prerequisites
 
@@ -49,7 +49,7 @@ cd server
 ```
 npm install
 ```
-7) Set node enviroment to production
+7) Set node environment to production
 ```
 export NODE_ENV=production
 ```
