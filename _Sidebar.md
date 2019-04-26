@@ -19,5 +19,6 @@
     * [API Key](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-bot-api-key)
     * [Chat ID](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-channelgroupuser-chat-id)
 * [[Advanced Users]]
-  * [HTTPS (SSL) Proxy](https://github.com/pagermon/pagermon/wiki/Advanced-Users)
-    * [Nginx]()
+  * [HTTPS (SSL) Proxy](https://github.com/pagermon/pagermon/wiki/Advanced-Users#https-ssl-proxy)
+    * [Nginx](https://github.com/pagermon/pagermon/wiki/Advanced-Users#nginx-proxy)
+    * [Apache](https://github.com/pagermon/pagermon/wiki/Advanced-Users#apache-proxy)
