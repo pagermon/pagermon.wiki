@@ -9,7 +9,7 @@
   * [Using PM2](https://github.com/pagermon/pagermon/wiki/Running-Pagermon-Server#pm2)
 * [[Client Installation]]
   * [Installing Client](https://github.com/pagermon/pagermon/wiki/Client-Installation#installing-pagermon-client)
-  * [Configuring Pagermon Client](hhttps://github.com/pagermon/pagermon/wiki/Client-Installation#configuring-pagermon-client)
+  * [Configuring Pagermon Client](https://github.com/pagermon/pagermon/wiki/Client-Installation#configuring-pagermon-client)
 * [[Running Pagermon Client]]
 * [[Accessing Pagermon]]
 * [[Notifications]]
