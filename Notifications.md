@@ -47,7 +47,20 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 
 **User:**
 
-If you want to transmit Pagermon messages to a certain user.
+If you want to transmit Pagermon messages to a certain user there is a few way you can do this
+
+**From your Telegram app:**
+
+1) Start a new chat with **userinfobot**
+2) Start the bot `/start`
+3) The bot give a human readable answer with your Id, First and Last name.
+ Or
+1) Start a new chat with **jsondumpbot**
+2) Start the bot `/start`
+3) The bot give a machine readable answer in **json** format. Your id is `from.id` or `chat.id`
+
+**From your web browser **
+
 1) Lookup user bot username in search bar and start conversation with bot
 2) To get the Chat ID Right Click [Here](https://api.telegram.org/botINSERTAPIKEYHERE/getUpdates) and open in a new window
 4) Edit address and after https://api.telegram.org/bot insert the API Key for your bot so it looks like this
