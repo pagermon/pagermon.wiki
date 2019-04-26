@@ -25,9 +25,9 @@ These programs/libraries are required for Pagermon Server to work
 
 ## Installing Pagermon Server
 
-1) Clone the Pagermon repo from https://github.com/davidmckenzie/pagermon
+1) Clone the Pagermon repo from https://github.com/pagermon/pagermon
 ```
-git clone https://github.com/davidmckenzie/pagermon.git
+git clone https://github.com/pagermon/pagermon.git
 ```
 2) Move into the Pagermon directory
 ```
