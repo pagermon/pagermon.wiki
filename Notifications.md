@@ -59,7 +59,7 @@ If you want to transmit Pagermon messages to a certain user there is a few way y
 2) Start the bot `/start`
 3) The bot give a machine readable answer in **json** format. Your id is `from.id` or `chat.id`
 
-**From your web browser **
+**From your web browser:**
 
 1) Lookup user bot username in search bar and start conversation with bot
 2) To get the Chat ID Right Click [Here](https://api.telegram.org/botINSERTAPIKEYHERE/getUpdates) and open in a new window
