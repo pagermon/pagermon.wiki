@@ -54,7 +54,8 @@ If you want to transmit Pagermon messages to a certain user there is a few way y
 1) Start a new chat with **userinfobot**
 2) Start the bot `/start`
 3) The bot give a human readable answer with your Id, First and Last name.
- Or
+
+**Or**
 1) Start a new chat with **jsondumpbot**
 2) Start the bot `/start`
 3) The bot give a machine readable answer in **json** format. Your id is `from.id` or `chat.id`
