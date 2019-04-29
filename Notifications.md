@@ -1,5 +1,14 @@
 ## Pushover Notifications
 
+To get Pushover Notifications working with Pagermon you need a few things
+* Pushover Account
+* Pushover Bot API Key
+
+### **Pushover Account**
+Get an account from https://pushover.net/
+
+### **Pushover API Key**
+Get Api from https://pushover.net/
 
 ## Telegram Notifications
 
