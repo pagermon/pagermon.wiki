@@ -102,4 +102,4 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 7) get the data after "id": which will look like `483981256`
 8) Enter this Chat ID into Telegram section in the Alias in Pagermon
 
-
+# Other
