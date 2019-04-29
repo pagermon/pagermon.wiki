@@ -1,3 +1,5 @@
+# Notification
+
 ## Discord Notifications
 
 To get Discord Notifications working with Pagermon you need a few things
