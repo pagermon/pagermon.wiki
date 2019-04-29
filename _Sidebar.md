@@ -14,6 +14,8 @@
 * [[Accessing Pagermon]]
 * [[Notifications]]
   * [Pushover](https://github.com/pagermon/pagermon/wiki/Notifications#pushover-notifications)
+    * [Create Account](https://github.com/pagermon/pagermon/wiki/Notifications#pushover-account)
+    * [API Key](https://github.com/pagermon/pagermon/wiki/Notifications#pushover-api-key)
   * [Telegram](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-notifications)
     * [Create Account](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-account)
     * [API Key](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-bot-api-key)
