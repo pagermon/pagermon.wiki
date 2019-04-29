@@ -13,6 +13,9 @@
 * [[Running Pagermon Client]]
 * [[Accessing Pagermon]]
 * [[Notifications]]
+  * [Discord](https://github.com/pagermon/pagermon/wiki/Notifications#discord-notifications)
+    * [Create Account](https://github.com/pagermon/pagermon/wiki/Notifications#discord-account)
+    * [Webhook API](https://github.com/pagermon/pagermon/wiki/Notifications#discord-webhooks)
   * [Pushover](https://github.com/pagermon/pagermon/wiki/Notifications#pushover-notifications)
     * [Create Account](https://github.com/pagermon/pagermon/wiki/Notifications#pushover-account)
     * [API Key](https://github.com/pagermon/pagermon/wiki/Notifications#pushover-api-key)
