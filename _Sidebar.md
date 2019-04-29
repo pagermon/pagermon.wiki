@@ -13,7 +13,7 @@
 * [[Running Pagermon Client]]
 * [[Accessing Pagermon]]
 * [[Plugins]]
-  * [[Notifications]]
+  * [Notifications](https://github.com/pagermon/pagermon/wiki/Plugins#notification)
     * [Discord](https://github.com/pagermon/pagermon/wiki/Notifications#discord-notifications)
       * [Create Account](https://github.com/pagermon/pagermon/wiki/Notifications#discord-account)
       * [Webhook API](https://github.com/pagermon/pagermon/wiki/Notifications#discord-webhooks)
