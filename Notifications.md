@@ -1,3 +1,21 @@
+## Discord Notifications
+
+To get Discord Notifications working with Pagermon you need a few things
+* Create a new account or have Admin Access on a Discord Server
+* Get Discord Webhooks
+
+### **Discord Account**
+To create a Discord account you will need to download Discord App on your PC OS (Linux,OSX or Windows) or create an account on the Discord Website ([Register Account](https://discordapp.com/register))
+
+Once you have registered you can create a Discord Server see link - [Create Server](https://support.discordapp.com/hc/en-us/articles/204849977-How-do-I-create-a-server-)
+
+### **Discord Webhooks**
+The Discord Webhoo will allow communication between Pagermon and Discord Channel and this Webhook goes into the Discord Plugin under each Alias you want to send to discord
+
+To get Discord Webhook see link - [Create Webhook](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
+
+Once you have the Webhook you can put this in the Pagermon Discord Plugin under each Alias you want to send to Discord Server.
+
 ## Pushover Notifications
 
 To get Pushover Notifications working with Pagermon you need a few things
@@ -5,7 +23,7 @@ To get Pushover Notifications working with Pagermon you need a few things
 * Pushover Bot API Key
 
 ### **Pushover Account**
-Get an account from https://pushover.net/
+Get an account from [Pushover.net](https://pushover.net/)
 
 ### **Pushover API Key**
 Get Api from https://pushover.net/
