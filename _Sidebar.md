@@ -24,7 +24,7 @@
       * [Create Account](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-account)
       * [API Key](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-bot-api-key)
       * [Chat ID](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-channelgroupuser-chat-id)
-  * [[Other]]
+  * [Other](https://github.com/pagermon/pagermon/wiki/Plugins#other)
 * [[Advanced Users]]
   * [HTTPS (SSL) Proxy](https://github.com/pagermon/pagermon/wiki/Advanced-Users#https-ssl-proxy)
     * [Nginx](https://github.com/pagermon/pagermon/wiki/Advanced-Users#nginx-proxy)
