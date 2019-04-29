@@ -103,3 +103,10 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 8) Enter this Chat ID into Telegram section in the Alias in Pagermon
 
 # Other
+## Filter
+
+This is how to Filter incoming messages based on regex
+
+### **Filter Use**
+
+(Insert Info)
