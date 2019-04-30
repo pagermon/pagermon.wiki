@@ -9,3 +9,9 @@ How to setup Nginx Proxy
 ### **Apache Proxy**
 
 How to setup Apache Proxy
+
+## Switching to MySQL Database
+
+### **Pre Requisities**
+
+### **Configuration**
