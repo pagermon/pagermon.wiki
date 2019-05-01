@@ -30,4 +30,4 @@
   * [HTTPS (SSL) Proxy](https://github.com/pagermon/pagermon/wiki/Advanced-Users#https-ssl-proxy)
     * [Nginx](https://github.com/pagermon/pagermon/wiki/Advanced-Users#nginx-proxy)
     * [Apache](https://github.com/pagermon/pagermon/wiki/Advanced-Users#apache-proxy)
-  * [MySQL Setup](https://github.com/pagermon/pagermon/wiki/Advanced-Users##switching-to-mysql-database
+  * [MySQL Setup](https://github.com/pagermon/pagermon/wiki/Advanced-Users##switching-to-mysql-database)
