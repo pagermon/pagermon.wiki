@@ -26,6 +26,7 @@
       * [Chat ID](https://github.com/pagermon/pagermon/wiki/Notifications#telegram-channelgroupuser-chat-id)
   * [Other](https://github.com/pagermon/pagermon/wiki/Plugins#other)
       * [Filter](https://github.com/pagermon/pagermon/wiki/Plugins#filter)
+      * [PowerShell](https://github.com/pagermon/pagermon/wiki/Plugins#powershell)
 * [[Advanced Users]]
   * [HTTPS (SSL) Proxy](https://github.com/pagermon/pagermon/wiki/Advanced-Users#https-ssl-proxy)
     * [Nginx](https://github.com/pagermon/pagermon/wiki/Advanced-Users#nginx-proxy)
