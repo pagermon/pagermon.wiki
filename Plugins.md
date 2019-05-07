@@ -107,6 +107,18 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 
 This is how to Filter incoming messages based on regex
 
-### **Filter Use**
+## PowerShell
 
-(Insert Info)
+### **Script Setup**
+The Shell plugin allows you to run your own scripts (bash / powershell) for the desired aliases.
+- Enable the plugin in "Settings" 
+- Create or edit the desired alias
+ - Enable shell plugin for this alias and create file named {ID}.sh (Linux) or {ID}.ps1 (Windows)
+**Files must be stored into "pagermon/server/plugins/Shell/"**
+**Ex :** "5.sh", 5 represents the alias ID
+ - To use the same script file as another alias, enter the alias ID of the file to be used in the "Override Alias" field
+
+### **Script Use**
+ 
+The script receives 3 arguments, <address (Integer)> <message (Text)> <data (JSON)>
+ Data contains many elements like, Id, timestamp, alias, agency, icon, color,  pluginconf...
