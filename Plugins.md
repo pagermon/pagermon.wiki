@@ -107,7 +107,7 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 
 This is how to Filter incoming messages based on regex
 
-## PowerShell
+## Shell Script
 
 ### **Script Setup**
 The Shell plugin allows you to run your own scripts (bash / powershell) for the desired aliases.
