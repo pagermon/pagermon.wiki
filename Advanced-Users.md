@@ -28,17 +28,17 @@ error : update `messages` set `alias_id` = (select `id` from `capcodes` where `m
 
 To be added
 
-**ER_TOO_LONG_KEY**
+~~**ER_TOO_LONG_KEY**~~ **FIXED IN 0.3.2**
 
-Some installations of MySQL (MariaDB) may throw this error on initial setup
+~~Some installations of MySQL (MariaDB) may throw this error on initial setup~~
 
 ```` 
 error : alter table `capcodes` add unique `cc_pk_idx`(`id`, `address`) - ER_TOO_LONG_KEY: Specified key was too long; max key length is 767 bytes
 ````
 
-**Fix**
+~~**Fix**~~
 
-Open the mysql console 
+~~Open the mysql console~~
 ````
 sudo mysql
 USE DATABASE 'databasename';
