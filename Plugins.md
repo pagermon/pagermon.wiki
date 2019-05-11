@@ -70,6 +70,9 @@ This is how to get SMTP (Mail) Notifications
 **SMTP Password:** This is the Password to authenticate to your mail server   
 **Enable Enable SSL/TLS** Tick this if you want to use SSL/TSL (Secure Authentication)   
 
+### **SMTP Use**
+Click the **SMTP Plugin** checkbox under each alias you want to have SMTP (Mail) notifications to be sent.
+
 ## Slack Notifications
 
 This is how to get Slack Notifications
