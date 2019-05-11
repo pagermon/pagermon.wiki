@@ -56,7 +56,19 @@ This is how to use the RegexReplace Plugin
 
 ## SMTP Notifications
 
-This is how to get SMTP Notifications
+This is how to get SMTP (Mail) Notifications
+
+### **SMTP Setup**
+
+1) Click **Enable the SMTP Plugin** under settings
+2) Enter the following details below:
+**Mail From Address:** This is the address you want to see in the FROM email address eg. pagermon@mydomainame.com
+**Mail From Name:** This is the name you want associated with the FROM email address eg. Pagermon Server
+**Hostname:** This is the hostname/ip of your mail server eg. mail.mydomainame.com
+**Port:** This is the port for the mail server eg. 25 or 465 (SSL)
+**SMTP Username:** This is the Username use to authenticate to your mail server
+**SMTP Password:** This is the Password to authenticate to your mail server
+**Enable Enable SSL/TLS** Tick this if you want to use SSL/TSL (Secure Authentication)
 
 ## Slack Notifications
 
