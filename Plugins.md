@@ -7,16 +7,34 @@ To get Discord Notifications working with Pagermon you need a few things
 * Get Discord Webhooks
 
 ### **Discord Account**
+
 To create a Discord account you will need to download Discord App on your PC OS (Linux,OSX or Windows) or create an account on the Discord Website ([Register Account](https://discordapp.com/register))
 
 Once you have registered you can create a Discord Server see link - [Create Server](https://support.discordapp.com/hc/en-us/articles/204849977-How-do-I-create-a-server-)
 
 ### **Discord Webhooks**
+
 The Discord Webhoo will allow communication between Pagermon and Discord Channel and this Webhook goes into the Discord Plugin under each Alias you want to send to discord
 
 To get Discord Webhook see link - [Create Webhook](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
 Once you have the Webhook you can put this in the Pagermon Discord Plugin under each Alias you want to send to Discord Server.
+
+## Filter Plugin
+
+This is how to Filter incoming messages based on regex
+
+## Gotify Notifications
+
+This is how to get Gotify Notifications
+
+## MessageRepeat Plugin
+
+This is how to use the MessagerRepeatPlugin
+
+## MicrosoftTeams Notifications
+
+This is how to get Microsoft Teams Notifications
 
 ## Pushover Notifications
 
@@ -25,10 +43,24 @@ To get Pushover Notifications working with Pagermon you need a few things
 * Pushover Bot API Key
 
 ### **Pushover Account**
+
 Get an account from [Pushover.net](https://pushover.net/)
 
 ### **Pushover API Key**
+
 Get Api from https://pushover.net/
+
+## RegexReplace Plugin
+
+This is how to use the RegexReplace Plugin
+
+## SMTP Notifications
+
+This is how to get SMTP Notifications
+
+## Slack Notifications
+
+This is how to get Slack Notifications
 
 ## Telegram Notifications
 
@@ -38,13 +70,13 @@ To get Telegram Notifications working with Pagermon you need a few things
 * Telegram Channel/Group or User Chat ID
 
 ### **Telegram Account**
+
 1) Download Telegram on your mobile device from [Telegram App](https://telegram.org/apps) Page
 2) Open the App and enter your phone number and enter confirmation code
 
 ### **Telegram Bot API Key**
 
 This is the key that will allow communication between Pagermon and Telegram API and goes into Settings in Pagermon
-
 1) Click Contacts at the bottom of the screen 
 2) In the search bar at the top of the screen enter @BotFather and click on it
 3) Click Start to start conversation with BotFather
@@ -56,6 +88,7 @@ It will look like this: `517933208:Z1AcweYqmPgatZ4BARcwKxDCdOHByP13GOq`
 8) Enter this HTTP API into the Settings section in Pagermon.
 
 ### **Telegram Channel/Group/User Chat ID**
+
 This is the Chat ID of the channel/group or User that goes into each Alias in Pagermon
 Select below which one you want to send Pagermon notifications to.
 
@@ -85,6 +118,7 @@ If you want to transmit Pagermon messages to a certain user there is a few way y
 3) The bot give a human readable answer with your Id, First and Last name.
 
 **Or**
+
 1) Start a new chat with **jsondumpbot**
 2) Start the bot `/start`
 3) The bot give a machine readable answer in **json** format. Your id is `from.id` or `chat.id`
@@ -102,14 +136,18 @@ Example: `{"ok":true,"result":[{"update_id":39566311,
 7) get the data after "id": which will look like `483981256`
 8) Enter this Chat ID into Telegram section in the Alias in Pagermon
 
-# Other
-## Filter
+## Template Plugin
 
-This is how to Filter incoming messages based on regex
+This is how to use the Template Plugin
 
-## Shell Script
+## Twitter Notifications
+
+This is how to get Twitter Notificaitons
+
+## Shell Script Plugin
 
 ### **Script Setup**
+
 The Shell plugin allows you to run your own scripts (bash / powershell) for the desired aliases.
 - Enable the plugin in "Settings" 
 - Create or edit the desired alias
