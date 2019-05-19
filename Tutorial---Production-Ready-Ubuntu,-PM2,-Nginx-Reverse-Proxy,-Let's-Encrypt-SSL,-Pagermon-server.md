@@ -170,7 +170,8 @@ sudo env PATH=$PATH:/home/YOURUSERNAME/.nvm/versions/node/v10.15.3/bin /home/YOU
 
 You should now be able to browse to your domain name and see the Pagermon home page, with a valid SSL Certificate. 
 
-From here you should Login to your site with the default credentials
+From here you should Login to your site with the default credentials and change these immediately.
+
 Username: admin
 Password: changeme
 
@@ -178,4 +179,4 @@ Select the admin dropdown and "Reset Password"
 
 ![](https://i.imgur.com/gcb4ohW.png)
 
-Then select the admin dropdown and settings, we recommend changing the default API Keys and Session Secret to avoid abuse. 
+Then select the admin dropdown again and settings we recommend changing the default API Keys and Session Secret to avoid abuse. 
