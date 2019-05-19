@@ -139,6 +139,7 @@ sudo ln -s /etc/nginx/sites-available/pagermon /etc/nginx/sites-enabled/
 ```
 
 Now we'll request our certificate from Certbot, ensure you use a valid email address in case there are ever issues renewing your certificate
+
 With WWW record:
 ```
 sudo certbot --nginx --non-interactive --no-redirect -d pagermonhome.local -d www.dev.pagermonhome.local --agree-tos -m YOU@YOUREMAIL.com
