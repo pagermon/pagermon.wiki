@@ -4,6 +4,7 @@
   * [Recommended](https://github.com/pagermon/pagermon/wiki/Server-Installation#recommended)
   * [Installing Prerequisites](https://github.com/pagermon/pagermon/wiki/Server-Installation#installing-prerequisites)
   * [Installing Pagermon Server](https://github.com/pagermon/pagermon/wiki/Server-Installation#installing-pagermon-server)
+  * [Tutorial - Ubuntu,Nginx,PM2,Let's Encrypt](https://github.com/pagermon/pagermon/wiki/Tutorial---Production-Ready-Ubuntu,-PM2,-Nginx-Reverse-Proxy,-Let's-Encrypt-SSL,-Pagermon-server)
 * [[Running Pagermon Server]]
   * [Stand Alone](https://github.com/pagermon/pagermon/wiki/Running-Pagermon-Server#stand-alone)
   * [Using PM2](https://github.com/pagermon/pagermon/wiki/Running-Pagermon-Server#pm2)
