@@ -59,7 +59,7 @@ Next we'll download Pagermon and install
 
 ```
 cd $HOME
-git clone https://github.com/pagermon/pagermon.gi
+git clone https://github.com/pagermon/pagermon.git
 cd $HOME/pagermon/server
 npm install
 ```
