@@ -142,7 +142,7 @@ Now we'll request our certificate from Certbot, ensure you use a valid email add
 
 With WWW record:
 ```
-sudo certbot --nginx --non-interactive --no-redirect -d pagermonhome.local -d www.dev.pagermonhome.local --agree-tos -m YOU@YOUREMAIL.com
+sudo certbot --nginx --non-interactive --no-redirect -d pagermonhome.local -d www.pagermonhome.local --agree-tos -m YOU@YOUREMAIL.com
 sudo systemctl restart nginx
 ```
 Without WWW record:
