@@ -18,7 +18,7 @@ These programs/libraries are required for Pagermon Server to work
 1) Install [nvm (Node Version Manager)](https://github.com/creationix/nvm#installation) and follow instructions on that page to install the latest "lts" release of Node
 2) Run the following commands from Terminal:
 ``` 
-    sudo apt-get install npm sqlite3 git vi
+    sudo apt-get install sqlite3 git vi
     npm install npm@latest -g
     npm install pm2@latest -g
 ```
