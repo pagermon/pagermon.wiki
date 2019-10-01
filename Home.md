@@ -3,5 +3,5 @@ These instructions will help you get Pagermon up and running on your local machi
 
 Pagermon comes in two parts:
 
-* Server - Serves Web Content and receives pager info from client. 
-* Client - Decodes Pager Information and sends it to client.
+* [Server](https://github.com/pagermon/pagermon/wiki/Server-Installation) - Serves Web Content and receives pager info from client. 
+* [Client](https://github.com/pagermon/pagermon/wiki/Client-Installation) - Decodes Pager Information and sends it to client.
