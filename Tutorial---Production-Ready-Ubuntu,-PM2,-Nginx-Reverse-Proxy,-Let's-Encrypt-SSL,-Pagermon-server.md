@@ -79,9 +79,9 @@ Open the file using your favourite editor vim/nano etc, for the purposes of this
 nano $HOME/pagermon/server/process.json
 ```
 
-Edit line 3 to match your environment, replace YOURUSERNAMEHERE with the username of the user you are using. 
+Edit line 3 to match your environment. 
 ```
-"cwd"              : "/home/YOURUSERNAMEHERE/pagermon/server",
+"cwd"              : "/home/$USER/pagermon/server",
 ```
 
 Edit Line 22 to your domain name 
@@ -154,18 +154,18 @@ sudo systemctl restart nginx
 ### Starting Pagermon and configuring start at boot. 
 
 Lastly we'll configure PM2 
-First we'll ensure PM2-Logrotate is installed to rotate log files - ensure you change YOURUSERNAME to the username you are using
+First we'll ensure PM2-Logrotate is installed to rotate log files
 
 ```
 pm2 install pm2-logrotate
-sudo env PATH=$PATH:/home/daniel/.nvm/versions/node/v10.15.3/bin pm2 logrotate -u YOURUSERNAME
+sudo env PATH=$PATH:/home/$USER/.nvm/versions/node/v10.15.3/bin pm2 logrotate -u $USER
 ```
 
-Now we'll finally start Pagermon and set it to start on reboot ensuring to edit all instances of YOURUSERNAME to be your username. 
+Now we'll finally start Pagermon and set it to start on reboot.
 ```
 pm2 start $HOME/pagermon/server/process.json
 pm2 save
-sudo env PATH=$PATH:/home/YOURUSERNAME/.nvm/versions/node/v10.15.3/bin /home/YOURUSERNAME/.nvm/versions/node/v10.15.3/lib/node_modules/pm2/bin/pm2 startup systemd -u YOURUSERNAME --hp /home/YOURUSERNAME
+sudo env PATH=$PATH:/home/$USER/.nvm/versions/node/v10.15.3/bin /home/$USER/.nvm/versions/node/v10.15.3/lib/node_modules/pm2/bin/pm2 startup systemd -u $USER --hp /home/$USER
 ```
 
 You should now be able to browse to your domain name and see the Pagermon home page, with a valid SSL Certificate. 
