@@ -158,14 +158,14 @@ First we'll ensure PM2-Logrotate is installed to rotate log files
 
 ```
 pm2 install pm2-logrotate
-sudo env PATH=$PATH:/home/$USER/.nvm/versions/node/v10.15.3/bin pm2 logrotate -u $USER
+sudo env PATH=$PATH:/home/$USER/.nvm/versions/node/v12.16.0/bin pm2 logrotate -u $USER
 ```
 
 Now we'll finally start Pagermon and set it to start on reboot.
 ```
 pm2 start $HOME/pagermon/server/process.json
 pm2 save
-sudo env PATH=$PATH:/home/$USER/.nvm/versions/node/v10.15.3/bin /home/$USER/.nvm/versions/node/v10.15.3/lib/node_modules/pm2/bin/pm2 startup systemd -u $USER --hp /home/$USER
+sudo env PATH=$PATH:/home/$USER/.nvm/versions/node/v12.16.0/bin /home/$USER/.nvm/versions/node/v12.16.0/lib/node_modules/pm2/bin/pm2 startup systemd -u $USER --hp /home/$USER
 ```
 
 You should now be able to browse to your domain name and see the Pagermon home page, with a valid SSL Certificate. 
