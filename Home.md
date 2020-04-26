@@ -7,4 +7,5 @@ Pagermon comes in two parts:
 * [Client](https://github.com/pagermon/pagermon/wiki/Client-Installation) - Decodes Pager Information and sends it to client.
 
 **NOTE:**
+
 **This wiki assumes you have basic Linux knowledge on how to install packages and edit files**
