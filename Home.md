@@ -6,4 +6,4 @@ Pagermon comes in two parts:
 * [Server](https://github.com/pagermon/pagermon/wiki/Server-Installation) - Serves Web Content and receives pager info from client. 
 * [Client](https://github.com/pagermon/pagermon/wiki/Client-Installation) - Decodes Pager Information and sends it to client.
 
-**NOTE: This wiki assumes you have basic Linux knowledge on how to install packages and edit files **
+**NOTE: This wiki assumes you have basic Linux knowledge on how to install packages and edit files**
