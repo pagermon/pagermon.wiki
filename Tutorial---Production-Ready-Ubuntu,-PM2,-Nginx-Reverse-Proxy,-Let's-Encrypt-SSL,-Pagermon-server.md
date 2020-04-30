@@ -13,7 +13,7 @@ This guide does not include the following:
 For the purposes of the guide we will use the domain pagermonhome.local for all examples - please replace this with your own domain before running commands. 
 
 ## Prerequisites
-* **Installed and Patched Ubuntu 18.04.1 **
+* **Installed and Patched Ubuntu 18.04.1**
 * SUDO Access
 * A valid registered domain name
     * This domain must be pointed to the static ip of your server before beginning 
