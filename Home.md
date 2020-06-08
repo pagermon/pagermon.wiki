@@ -5,7 +5,7 @@ Pagermon comes in two parts:
 
 * [Server](https://github.com/pagermon/pagermon/wiki/Server-Installation) - Serves Web Content and receives pager info from client. 
 * [Client](https://github.com/pagermon/pagermon/wiki/Client-Installation) - Decodes Pager Information and sends it to client.
-* [PagermonPi](https://github.com/pagermon/pagermon/wiki/PagermonPi-Image-For-Raspberry-Pi) - Raspberry Pi Image
+* [PagermonPi](https://github.com/pagermon/pagermon/wiki/PagermonPi-Image-For-Raspberry-Pi) - Raspberry Pi Image with Pagermon installed.
 
 **NOTE:**
 
