@@ -13,7 +13,7 @@
   * [Configuring Pagermon Client](https://github.com/pagermon/pagermon/wiki/Client-Installation#configuring-pagermon-client)
 * [[Running Pagermon Client]]
 * [[Accessing Pagermon]]
-* [[Pagermon Pi Image]](https://github.com/pagermon/pagermon/wiki/PagermonPi-Image-For-Raspberry-Pi)
+* [PagermonPi Image](https://github.com/pagermon/pagermon/wiki/PagermonPi-Image-For-Raspberry-Pi)
 * [[Plugins]]
   * [Discord](https://github.com/pagermon/pagermon/wiki/Plugins#discord-notifications)
     * [Create Account](https://github.com/pagermon/pagermon/wiki/Plugins#discord-account)
