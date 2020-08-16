@@ -48,8 +48,10 @@ Wait till this is finished
 
 ## Running Pagermon Server
 1) Type ``cd ~/pagermon/server/`` to make sure your in the right directory
-2) Type ``pm2 start process.json`` 
-3) Type ``pm2 status``to check Pagermon Server is running
+2) Type ``cp process-default.json process.json
+3) Type ``nano process.json`` to edit file parameters (If Needed)
+4) Type ``pm2 start process.json`` 
+5) Type ``pm2 status``to check Pagermon Server is running
 
 ## Accessing Pagermon via Web
 1) Open your browser on your PC on the network and browse to http://(PagermonPi IP):3000
