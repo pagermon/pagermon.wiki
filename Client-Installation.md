@@ -7,6 +7,7 @@ These programs/libraries are required for Pagermon Client to work
 * [nodejs](https://nodejs.org/) - JavaScript Programming Language **(Only if installing separate from server)** 
 * [npm](https://www.npmjs.com/) - Javascript Package Manager **(Only if installing separate from server)**
 * [Git Client](https://git-scm.com/) - Github.com client for getting source code **(Only if installing separate from server)**
+* [multimon-ng](https://github.com/EliasOenal/multimon-ng) - Does the actual pager decoding
 
 ## Installing Pagermon Client
 
