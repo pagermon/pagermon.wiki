@@ -52,7 +52,7 @@ Wait till this is finished
 3) Type ``pm2 start process.json`` 
 4) Type ``pm2 save``
 5) Type ``sudo pm2 startup``
-4) Type ``pm2 status``to check Pagermon Server is running
+6) Type ``pm2 status``to check Pagermon Server is running
 
 ## Accessing Pagermon via Web
 1) Open your browser on your PC on the network and browse to http://(PagermonPi IP):3000
@@ -103,7 +103,7 @@ node reader.js
 2) Type ``pm2 start reader.sh``
 3) Type ``pm2 save``
 4) Type ``sudo pm2 startup``
-3) Type ``pm2 status``to check Pagermon Client is running
+5) Type ``pm2 status``to check Pagermon Client is running
 
 Pagermon Client is now running.
 
