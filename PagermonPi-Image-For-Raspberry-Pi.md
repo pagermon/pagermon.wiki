@@ -50,6 +50,8 @@ Wait till this is finished
 1) Type ``cd ~/pagermon/server/`` to make sure your in the right directory
 2) Type ``nano process.json`` to edit file parameters (If Needed)
 3) Type ``pm2 start process.json`` 
+4) Type ``pm2 save``
+5) Type ``sudo pm2 startup``
 4) Type ``pm2 status``to check Pagermon Server is running
 
 ## Accessing Pagermon via Web
