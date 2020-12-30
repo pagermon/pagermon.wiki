@@ -60,7 +60,7 @@ If you don't know the Ip then type ``ifconfig`` and look for eth0(Lan) or wlan0(
 2) Default credentials are 'admin' / 'changeme'
 3) Head to /admin, change your password, and generate some API keys
 
-Grab your API keys and drop them in the [Pagermon Client Config](https://github.com/s3m1s0n1c/PagermonPi/wiki/PagermonPi-Image-For-Raspberry-Pi#configure-pagermon-client-config), then you're good to go!
+Grab your API keys and drop them in the [Pagermon Client Config](https://github.com/pagermon/pagermon/wiki/PagermonPi-Image-For-Raspberry-Pi#configure-pagermon-client-config), then you're good to go!
 
 ## Setting up Pagermon Client
 1) Type ``cd ~/pagermon/client/``
