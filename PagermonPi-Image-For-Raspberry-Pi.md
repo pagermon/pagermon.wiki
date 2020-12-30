@@ -102,7 +102,7 @@ node reader.js
 1) Type ``cd ~/pagermon/client/``
 2) Type ``pm2 start reader.sh``
 3) Type ``pm2 save``
-4) Type ``sudo pm2 startup``
+4) Type ``pm2 startup``
 5) Type ``pm2 status``to check Pagermon Client is running
 
 Pagermon Client is now running.
