@@ -25,7 +25,7 @@ pm2 start process.json
 
 2) To start on boot, let pm2 handle it:
 ```
-    sudo pm2 startup
+    pm2 startup
     pm2 save
 ```
 3) You probably want to rotate logs, too:
