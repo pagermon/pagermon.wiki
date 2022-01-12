@@ -39,7 +39,7 @@ cp server/process-default.json server/process.json
 ````
 4) Use your fave editor to edit process.json to suit your environment
 ```
-vi process.json` or `nano process.json
+vi server/process.json` or `nano server/process.json
 ```
 5) Move into Pagermon Server directory
 ```
