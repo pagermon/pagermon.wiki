@@ -5,7 +5,7 @@
 * [SD Card Reader](https://www.ebay.com.au/sch/i.html?_from=R40&_nkw=SD+Card+Reader) - SD Card Reader
 * [WinRAR](https://www.win-rar.com/)
 
-## Getting Started
+# Getting Started
 
 1) Download the latest [PagermonPi](https://github.com/pagermon/pagermon/releases) Image from Pagermon Releases page
 2) Extract file onto your PC using WinRAR
@@ -43,7 +43,7 @@ Password is now changed
 2) Type ``sudo apt -y upgrade``
 Wait till this is finished
 
-## Running Pagermon Server
+# Running Pagermon Server
 1) Type ``cd ~/pagermon/server/`` to make sure your in the right directory
 3) Type ``pm2 start process.json`` 
 4) Type ``pm2 save``
@@ -58,7 +58,7 @@ If you don't know the Ip then type ``ifconfig`` and look for eth0(Lan) or wlan0(
 
 Grab your API keys and drop them in the [Pagermon Client Config](https://github.com/pagermon/pagermon/wiki/PagermonPi-Image-For-Raspberry-Pi#configure-pagermon-client-config), then you're good to go!
 
-## Setting up and configuring Pagermon Client
+# Setting up and configuring Pagermon Client
 1) Type ``cd ~/pagermon/client/``
 2) Move into the client config directory by typing ``cd ~/pagermon/client/config/``
 3) Copy default.json to config.json using ``cp default.json config.json``
