@@ -89,7 +89,7 @@ multimon-ng -q -b1 -c -a POCSAG512 -f alpha -t raw /dev/stdin |
 node reader.js
 ```
 
--d 0 - change this to your rtl_device number using rtl_test
+-d 0 - change this to your rtl_device number using rtl_test ( If you only have one SDR attached - this is usually 0)
 
 -f 148.5875M - change this to the frequency you are decoding
 
