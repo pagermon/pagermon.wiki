@@ -1,3 +1,5 @@
+# THIS GUIDE IS CURRENTLY OUT OF DATE AND WILL NOT WORK. PR'S WELCOME TO FIX IT. 
+
 ## Introduction
 This guide is a step by step setup guide for setting up the following environment
 
